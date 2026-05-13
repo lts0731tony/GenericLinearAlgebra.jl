@@ -10,4 +10,5 @@ include("eigengeneral.jl")
 include("tridiag.jl")
 include("svd.jl")
 include("lapack.jl")
+include("krylov.jl")
 # end
